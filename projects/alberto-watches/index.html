@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALBERTO | Luxury Watches</title>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root{
+    --bg: #080808;
+    --card: #151515;
+    --text: #fff;
+    --gold: #d4af37;
+    --muted: #aaa;
+}
+
+body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, serif;
+}
+
+body.light{
+    --bg: #f5f1e8;
+    --card: #fff;
+    --text: #171717;
+    --muted: #666;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+    border-bottom: 1px solid var(--gold);
+}
+
+nav{
+    min-height: 80px;
+    width: 92%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo{
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+.logo-emblem{
+    width: 58px;
+    height: 58px;
+    display: block;
+    flex-shrink: 0;
+}
+.logo-emblem svg{
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+.logo-emblem .dial-outer,
+.logo-emblem .dial-inner{
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1.35;
+}
+.logo-emblem .dial-inner{
+    stroke-width: .65;
+    opacity: .75;
+}
+.logo-emblem .dial-ticks{
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1.35;
+    stroke-linecap: round;
+}
+.logo-emblem .letter-a{
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 2.5;
+    stroke-linecap: square;
+    stroke-linejoin: miter;
+}
+.logo-emblem .watch-hand{
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    opacity: .9;
+}
+.logo-emblem .dial-pin{
+    fill: var(--gold);
+}
+.logo-wording{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: var(--gold);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 5.5px;
+    line-height: 1;
+}
+.logo-wording span{
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    font-weight: normal;
+    letter-spacing: 3.5px;
+    text-align: left;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a{
+    color: var(--text);
+    text-decoration: none;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+nav a:hover{
+    color: var(--gold);
+}
+
+button{
+    cursor: pointer;
+}
+
+.theme-btn, .menu-btn{
+    background: none;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px;
+}
+
+.menu-btn{
+    display: none;
+}
+
+/* HERO */
+
+.hero{
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(90deg, #000 5%, #000c 50%, #0005), url("assets/classic-wide.jpg") center 48%/cover;
+}
+
+.hero-content{
+    max-width: 650px;
+}
+
+.hero h1{
+    font-size: 75px;
+    font-weight: normal;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.gold{
+    color: var(--gold);
+}
+
+.hero p{
+    color: #ddd;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    background: var(--gold);
+    color: #000;
+    padding: 14px 25px;
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    margin: 5px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: transparent;
+    color: var(--gold);
+}
+
+/* COMMON SECTION */
+
+section{
+    padding: 85px 7%;
+}
+
+.heading{
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading h2{
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.heading p{
+    color: var(--muted);
+    font-family: Arial;
+}
+
+/* COLLECTIONS */
+
+.categories{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category{
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.category img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.65);
+    transition: .4s;
+}
+
+.category:hover img{
+    transform: scale(1.08);
+}
+
+.category h3{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 26px;
+}
+
+/* PRODUCTS */
+
+.filters{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filters button{
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 18px;
+}
+
+.filters button.active,
+.filters button:hover{
+    background: var(--gold);
+    color: #000;
+}
+
+.search{
+    display: block;
+    width: min(350px, 100%);
+    margin: 0 auto 30px;
+    padding: 13px;
+    background: var(--card);
+    border: 1px solid var(--gold);
+    color: var(--text);
+}
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product{
+    background: var(--card);
+    border: 1px solid #d4af3735;
+    transition: .3s;
+}
+
+.product:hover{
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.product img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.product-info{
+    padding: 18px;
+}
+
+.product-info h3{
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.price{
+    color: var(--gold);
+    font-family: Arial;
+    margin-bottom: 15px;
+}
+
+.product-info button{
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+}
+
+.product-info button:hover{
+    background: var(--gold);
+    color: #000;
+}
+
+/* SHOPPING CART */
+
+.cart-btn{
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 13px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+.cart-btn span{
+    display: inline-grid;
+    place-items: center;
+    min-width: 20px;
+    height: 20px;
+    margin-left: 5px;
+    padding: 0 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: #080808;
+    font-weight: bold;
+}
+.add-cart-btn{
+    margin-top: 9px;
+    background: var(--gold) !important;
+    color: #080808 !important;
+    border: 1px solid var(--gold) !important;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.add-cart-btn:hover{
+    background: transparent !important;
+    color: var(--gold) !important;
+}
+.cart-modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 250;
+    background: #000b;
+    justify-content: flex-end;
+}
+.cart-panel{
+    width: min(480px, 100%);
+    height: 100%;
+    overflow: auto;
+    background: var(--card);
+    border-left: 1px solid var(--gold);
+    padding: 28px;
+}
+.cart-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.cart-head h2{
+    font-size: 28px;
+    font-weight: normal;
+}
+.cart-close{
+    background: none;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 7px 12px;
+    font-size: 20px;
+}
+.cart-item{
+    display: grid;
+    grid-template-columns: 76px 1fr auto;
+    gap: 13px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #d4af3740;
+}
+.cart-item img{
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+}
+.cart-item h3{
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+.cart-item p{
+    color: var(--gold);
+    font: 13px Arial;
+}
+.cart-controls{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+.cart-controls button,
+.remove-item{
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 3px 8px;
+}
+.remove-item{
+    border: 0;
+    font-size: 18px;
+}
+.cart-total{
+    display: flex;
+    justify-content: space-between;
+    font-size: 19px;
+    margin: 25px 0;
+    color: var(--gold);
+}
+.cart-empty{
+    text-align: center;
+    color: var(--muted);
+    padding: 55px 10px;
+    line-height: 2;
+}
+.cart-checkout{
+    width: 100%;
+    text-align: center;
+}
+
+@media(max-width: 700px){
+    .logo-emblem{
+        width: 43px;
+        height: 43px;
+    }
+    .logo-wording{
+        font-size: 21px;
+        letter-spacing: 3px;
+    }
+    .logo-wording span{
+        font-size: 7px;
+        letter-spacing: 2px;
+    }
+    .cart-btn{
+        padding: 8px;
+        font-size: 10px;
+    }
+}
+
+/* STORY */
+
+.story{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    background: var(--card);
+}
+
+.story img{
+    width: 100%;
+}
+
+.story h2{
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.story p{
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* PRICE LIST */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial;
+    background: var(--card);
+}
+
+th, td{
+    padding: 17px;
+    text-align: left;
+    border-bottom: 1px solid #d4af3740;
+}
+
+th{
+    color: var(--gold);
+}
+
+/* GALLERY */
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* STORE */
+
+.store{
+    background: var(--card);
+    padding: 50px;
+    text-align: center;
+}
+
+.store h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.store p{
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* SERVICES */
+
+.services{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service{
+    background: var(--card);
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #d4af3740;
+}
+
+.service h3{
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.service p{
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+    background: #17120a;
+    text-align: center;
+}
+
+.newsletter h2{
+    color: var(--gold);
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.newsletter input{
+    padding: 15px;
+    width: 280px;
+    max-width: 100%;
+    border: 1px solid var(--gold);
+    background: #222;
+    color: white;
+}
+
+/* FOOTER */
+
+footer{
+    padding: 50px 7%;
+    background: #050505;
+    color: white;
+}
+
+.footer-content{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+footer h3{
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+footer p, footer a{
+    color: #aaa;
+    line-height: 2;
+    text-decoration: none;
+}
+
+.copyright{
+    text-align: center;
+    margin-top: 35px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    color: #aaa;
+}
+
+/* POPUP */
+
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #000d;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content{
+    background: var(--card);
+    width: min(680px, calc(100vw - 40px));
+    max-width: 100%;
+    max-height: min(560px, calc(100dvh - 48px));
+    display: grid;
+    grid-template-columns: 0.92fr 1fr;
+    position: relative;
+    border: 1px solid var(--gold);
+    overflow: hidden;
+}
+
+.modal-content img{
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+}
+
+.modal-info{
+    min-width: 0;
+    padding: clamp(18px, 2.5vw, 28px);
+    overflow-y: auto;
+}
+
+.modal-info h2{
+    margin: 15px 0;
+}
+
+.modal-info p{
+    color: var(--muted);
+    line-height: 2;
+}
+
+.close{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    background: var(--gold);
+    border: none;
+    padding: 8px 13px;
+    font-size: 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px){
+    nav ul{
+        gap: 10px;
+    }
+    .products{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 700px){
+    .menu-btn{
+        display: block;
+    }
+    nav{
+        flex-wrap: wrap;
+    }
+    nav ul{
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 20px;
+    }
+    nav ul.show{
+        display: flex;
+    }
+    .hero h1{
+        font-size: 48px;
+    }
+    .hero{
+        min-height: 550px;
+    }
+    .categories, .products{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .story{
+        grid-template-columns: 1fr;
+    }
+    .services{
+        grid-template-columns: 1fr;
+    }
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-content{
+        grid-template-columns: 1fr;
+    }
+    .modal-content{
+        grid-template-columns: 1fr;
+        max-height: 90vh;
+        overflow: auto;
+    }
+    .modal-content img{
+        height: 220px;
+        min-height: 0;
+    }
+}
+
+@media(max-width: 400px){
+    .products{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PRODUCT MODAL: laptop, tablet and mobile sizing */
+.modal-info h2{
+    margin: 8px 0 10px;
+}
+.modal-info h3{
+    margin-bottom: 10px;
+}
+.modal-info p{
+    line-height: 1.7;
+}
+.modal-info .btn{
+    margin: 6px 6px 0 0;
+}
+
+@media(max-width: 700px){
+    .modal{
+        padding: 12px;
+    }
+    .modal-content{
+        width: min(440px, calc(100vw - 24px));
+        max-height: calc(100dvh - 24px);
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(130px, 26vh) auto;
+        overflow-y: auto;
+    }
+    .modal-content img{
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        max-height: 210px;
+    }
+    .modal-info{
+        padding: 18px 20px 20px;
+        overflow: visible;
+    }
+    .modal-info h2{
+        margin: 2px 0 8px;
+        padding-right: 34px;
+        font-size: 22px;
+    }
+    .modal-info h3{
+        margin-bottom: 8px;
+        font-size: 18px;
+    }
+    .modal-info p{
+        line-height: 1.55;
+        font-size: 14px;
+    }
+    .modal-info .btn{
+        margin: 10px 6px 0 0;
+    }
+    .close{
+        z-index: 2;
+        right: 8px;
+        top: 8px;
+        padding: 6px 11px;
+        font-size: 18px;
+    }
+}
+
+@media(max-width: 380px){
+    .modal-content{
+        grid-template-rows: minmax(115px, 22vh) auto;
+    }
+    .modal-info{
+        padding: 15px 16px 17px;
+    }
+    .modal-info h2{
+        font-size: 20px;
+    }
+}
+
+/* REQUIRED PROJECT FEATURES */
+.visitor-counter{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:3px;
+    min-width:62px;
+    padding:7px 10px;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    flex-shrink:0;
+    font-family:Arial,sans-serif;
+}
+.visitor-counter .visitor-label{
+    font-size:8px;
+    letter-spacing:1.5px;
+}
+.visitor-counter strong{
+    font-size:15px;
+    line-height:1;
+}
+nav ul a{
+    display:inline-block;
+    padding:9px 0;
+    transition:color .25s ease, opacity .25s ease;
+}
+nav ul a:hover,
+nav ul a:focus-visible,
+nav ul a.active{
+    color:var(--gold);
+}
+#technology, #support, #sitemap{
+    scroll-margin-top:95px;
+}
+.technology-grid, .support-grid, .sitemap-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:20px;
+}
+.technology-card, .support-card, .sitemap-card{
+    background:var(--card);
+    border:1px solid #d4af3740;
+    padding:28px;
+    transition:transform .25s ease,border-color .25s ease;
+}
+.technology-card:hover, .support-card:hover, .sitemap-card:hover{
+    transform:translateY(-4px);
+    border-color:var(--gold);
+}
+.technology-card h3, .support-card h3, .sitemap-card h3{
+    color:var(--gold);
+    margin-bottom:12px;
+}
+.technology-card p, .support-card p, .sitemap-card p{
+    color:var(--muted);
+    line-height:1.8;
+    font-family:Arial,sans-serif;
+    font-size:14px;
+}
+.sitemap-card a{
+    color:var(--muted);
+    text-decoration:none;
+    line-height:2.1;
+}
+.sitemap-card a:hover{color:var(--gold)}
+#albertoTicker{
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    z-index:150;
+    height:34px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    background:var(--gold);
+    color:#080808;
+    font:600 11px Arial,sans-serif;
+    letter-spacing:1px;
+    white-space:nowrap;
+}
+#albertoTicker .ticker-track{
+    display:inline-block;
+    min-width:max-content;
+    padding-left:100%;
+    animation:albertoTickerScroll 32s linear infinite;
+}
+#albertoTicker:hover .ticker-track{animation-play-state:paused}
+@keyframes albertoTickerScroll{
+    from{transform:translateX(0)}
+    to{transform:translateX(-100%)}
+}
+body{padding-bottom:34px}
+@media(max-width:1050px){
+    nav{gap:10px}
+    nav ul{gap:9px}
+    nav ul a{font-size:10px}
+    .logo-wording{font-size:23px;letter-spacing:4px}
+}
+@media(max-width:850px){
+    nav{flex-wrap:wrap;padding:10px 0}
+    nav ul{display:none;width:100%;order:5;flex-direction:column;gap:2px;padding:12px 0}
+    nav ul.show{display:flex}
+    nav ul li{width:100%}
+    nav ul a{display:block;padding:10px 12px;font-size:12px}
+    .menu-btn{display:block}
+    .visitor-counter{margin-left:auto}
+    .technology-grid,.support-grid,.sitemap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+    .technology-grid,.support-grid,.sitemap-grid{grid-template-columns:1fr}
+}
+
+
+/* HEADER ALIGNMENT FIX */
+nav{
+    width:94%;
+    gap:12px;
+}
+nav ul{
+    flex:1 1 auto;
+    min-width:0;
+    justify-content:space-between;
+    align-items:center;
+    gap:clamp(7px,0.85vw,13px);
+    margin:0;
+    padding:0;
+}
+nav ul li{
+    flex:0 0 auto;
+    white-space:nowrap;
+}
+nav ul a{
+    white-space:nowrap;
+    font-size:clamp(9px,0.78vw,11px);
+    letter-spacing:0;
+    padding:8px 0;
+}
+.visitor-counter{
+    display:flex;
+    flex:0 0 48px;
+    width:48px;
+    min-width:48px;
+    height:38px;
+    padding:3px 4px;
+    margin:0;
+    align-items:center;
+    justify-content:center;
+    gap:2px;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    font-family:Arial,sans-serif;
+    line-height:1;
+}
+.visitor-counter span{
+    font-size:7px;
+    letter-spacing:.8px;
+}
+.visitor-counter strong{
+    font-size:13px;
+}
+@media(max-width:1100px) and (min-width:851px){
+    nav{gap:8px;width:96%}
+    .logo-emblem{width:48px;height:48px}
+    .logo-wording{font-size:22px;letter-spacing:3px}
+    nav ul{gap:6px}
+    nav ul a{font-size:9px}
+    .visitor-counter{flex-basis:43px;width:43px;min-width:43px}
+}
+@media(max-width:850px){
+    nav{width:92%;gap:10px}
+    .visitor-counter{margin-left:auto}
+    nav ul{flex:0 0 100%;min-width:100%}
+    nav ul li{white-space:normal}
+    nav ul a{white-space:normal;font-size:12px}
+}
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+        <a class="logo" href="#home" aria-label="ALBERTO home">
+          <span class="logo-emblem" aria-hidden="true">
+            <svg viewBox="0 0 72 72">
+              <circle class="dial-outer" cx="36" cy="36" r="32"/>
+              <circle class="dial-inner" cx="36" cy="36" r="27.5"/>
+              <path class="dial-ticks" d="M36 7v5 M36 60v5 M7 36h5 M60 36h5 M15.5 15.5l3.6 3.6 M52.9 52.9l3.6 3.6 M56.5 15.5l-3.6 3.6 M19.1 52.9l-3.6 3.6"/>
+              <path class="letter-a" d="M19 49L35.8 19L53 49 M25.8 37.5H46"/>
+              <path class="watch-hand" d="M36 36L47 25 M36 36L29 46"/>
+              <circle class="dial-pin" cx="36" cy="36" r="2.2"/>
+            </svg>
+          </span>
+          <span class="logo-wording">ALBERTO<span>THE ART OF TIME</span></span>
+        </a>
+        <div class="visitor-counter" aria-label="Visitor count">
+          <span>VISITORS</span>
+          <strong id="visitorCount">1</strong>
+        </div>
+        
+        <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#watches">Watches</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#price">Price List</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#store">Store</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#sitemap">Sitemap</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <button class="cart-btn" onclick="openCart()" aria-label="Open shopping cart">CART <span id="cartCount">0</span></button>
+        <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle theme">☼</button>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+        </header>
+        
+        <!-- HOME -->
+        
+        <section class="hero" id="home">
+        <div class="hero-content">
+        <p class="gold">THE ART OF LUXURY WATCHES</p>
+        <h1>TIME IS THE<br><span class="gold">FINEST LUXURY.</span></h1>
+        <p>Discover the world of ALBERTO. Where timeless elegance meets modern craftsmanship.</p>
+        <a href="#watches" class="btn">EXPLORE WATCHES</a>
+        <a href="#story" class="btn">OUR STORY</a>
+        </div>
+        </section>
+        
+        <!-- COLLECTIONS -->
+        
+        <section id="collections">
+        <div class="heading">
+        <h2>OUR <span class="gold">COLLECTIONS</span></h2>
+        <p>Discover your personal style.</p>
+        </div>
+        
+        <div class="categories">
+        <div class="category"><img src="assets/classic-2.jpg"><h3>Classic</h3></div>
+        <div class="category"><img src="assets/executive.jpg"><h3>Chronograph</h3></div>
+        <div class="category"><img src="assets/img/images (10).jpg"><h3>Executive</h3></div>
+        <div class="category"><img src="assets/sport-4.jpg"><h3>Sport</h3></div>
+        <div class="category"><img src="assets/heritage-1.jpg"><h3>Heritage</h3></div>
+        <div class="category"><img src="assets/heritage-2.jpg"><h3>Minimal</h3></div>
+        </div>
+        </section>
+        
+        <!-- WATCHES -->
+        
+        <section id="watches">
+        <div class="heading">
+        <h2>SIGNATURE <span class="gold">WATCHES</span></h2>
+        <p>Explore our exclusive timepieces.</p>
+        </div>
+        
+        <div class="filters">
+        <button class="active" onclick="filterProducts('All',this)">All</button>
+        <button onclick="filterProducts('Classic',this)">Classic</button>
+        <button onclick="filterProducts('Sport',this)">Sport</button>
+        <button onclick="filterProducts('Executive',this)">Executive</button>
+        <button onclick="filterProducts('Chronograph',this)">Chronograph</button>
+        <button onclick="filterProducts('Heritage',this)">Heritage</button>
+        <button onclick="filterProducts('Minimal',this)">Minimal</button>
+        </div>
+        
+        <input class="search" id="search" placeholder="Search watches..." oninput="searchProducts()">
+        
+        <div class="products" id="productGrid"></div>
+        </section>
+        
+        <!-- STORY -->
+        
+        <section id="story">
+        <div class="story">
+        <img src="assets/executive.jpg" alt="ALBERTO luxury watch">
+        <div>
+        <h2>THE ART OF <span class="gold">TIME.</span></h2>
+        <p>ALBERTO represents elegance, sophistication and timeless craftsmanship. Every watch reflects our passion for beautiful design and precision.</p>
+        <br>
+        <a href="#collections" class="btn">DISCOVER MORE</a>
+        </div>
+        </div>
+        </section>
+        
+
+        <!-- TECHNOLOGY -->
+        <section id="technology">
+          <div class="heading">
+            <h2>WATCH <span class="gold">TECHNOLOGY</span></h2>
+            <p>Explore the technology behind modern timepieces.</p>
+          </div>
+          <div class="technology-grid">
+            <article class="technology-card">
+              <h3>Quartz Movement</h3>
+              <p>Quartz watches use a battery and a quartz crystal to regulate timekeeping.</p>
+            </article>
+            <article class="technology-card">
+              <h3>Automatic Movement</h3>
+              <p>Automatic mechanical watches use the motion of the wearer to wind the mainspring.</p>
+            </article>
+            <article class="technology-card">
+              <h3>Chronograph</h3>
+              <p>A chronograph adds a stopwatch function for measuring elapsed time.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- PRICE LIST -->
+        
+        <section id="price">
+        <div class="heading">
+        <h2>WATCH <span class="gold">PRICE LIST</span></h2>
+        <p>Our signature collection prices.</p>
+        </div>
+        
+        <div style="overflow-x:auto">
+        <table>
+        <thead>
+        <tr><th>Model</th><th>Reference</th><th>Price</th></tr>
+        </thead>
+        <tbody id="priceRows"></tbody>
+        </table>
+        </div>
+        </section>
+        
+        <!-- GALLERY -->
+        
+        <section id="gallery">
+        <div class="heading">
+        <h2>OUR <span class="gold">GALLERY</span></h2>
+        <p>Explore the beauty of ALBERTO.</p>
+        </div>
+        
+        <div class="gallery">
+        <img src="assets/classic-1.jpg">
+        <img src="assets/classic-2.jpg">
+        <img src="assets/executive.jpg">
+        <img src="assets/heritage-1.jpg">
+        <img src="assets/sport-2.jpg">
+        <img src="assets/sport-3.jpg">
+        </div>
+        </section>
+        
+        <!-- STORE LOCATOR -->
+        
+        <section id="store">
+        <div class="store">
+        <h2>FIND OUR <span class="gold">STORE</span></h2>
+        <p>Visit ALBERTO and discover your favourite timepiece.</p>
+        <p>Karachi, Pakistan</p>
+        <p>Monday - Saturday | 11 AM - 8 PM</p>
+        <a href="https://www.google.com/maps/search/watch+stores+Karachi" target="_blank" class="btn">FIND ON MAP</a>
+        </div>
+        </section>
+        
+        <!-- SERVICES -->
+        
+        <section id="services">
+        <div class="heading">
+        <h2>OUR <span class="gold">SERVICES</span></h2>
+        </div>
+        
+        <div class="services">
+        <div class="service">
+        <h3>Warranty</h3>
+        <p>Reliable warranty support for your timepiece.</p>
+        </div>
+        <div class="service">
+        <h3>Maintenance</h3>
+        <p>Professional watch care and maintenance.</p>
+        </div>
+        <div class="service">
+        <h3>Customer Support</h3>
+        <p>We are here to help with your questions.</p>
+        </div>
+        </div>
+        </section>
+        
+        <!-- NEWSLETTER -->
+        
+        <section class="newsletter">
+        <h2>JOIN THE ALBERTO WORLD</h2>
+        <p>Subscribe for latest collections and updates.</p>
+        <br>
+        <input type="email" id="email" placeholder="Enter your email">
+        <button class="btn" onclick="subscribe()">SUBSCRIBE</button>
+        </section>
+        
+        <!-- CONTACT -->
+        
+
+        <!-- SUPPORT -->
+        <section id="support">
+          <div class="heading">
+            <h2>CUSTOMER <span class="gold">SUPPORT</span></h2>
+            <p>Helpful information for your ALBERTO timepiece.</p>
+          </div>
+          <div class="support-grid">
+            <article class="support-card">
+              <h3>Product Information</h3>
+              <p>Visit the Watches section to explore available collections, product details and listed prices.</p>
+            </article>
+            <article class="support-card">
+              <h3>Care & Maintenance</h3>
+              <p>Follow the care instructions supplied with your watch and observe its stated water-resistance rating.</p>
+            </article>
+            <article class="support-card">
+              <h3>Repair & Service</h3>
+              <p>For repair or service enquiries, contact the store using the contact information shown below.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- SITEMAP -->
+        <section id="sitemap">
+          <div class="heading">
+            <h2>ALBERTO <span class="gold">SITEMAP</span></h2>
+            <p>Quick access to every section of the website.</p>
+          </div>
+          <div class="sitemap-grid">
+            <article class="sitemap-card">
+              <h3>Explore</h3>
+              <p><a href="#home">Home</a><br><a href="#collections">Collections</a><br><a href="#watches">Products / Watches</a><br><a href="#technology">Technology</a></p>
+            </article>
+            <article class="sitemap-card">
+              <h3>Discover</h3>
+              <p><a href="#price">Price List</a><br><a href="#gallery">Gallery</a><br><a href="#story">About Us</a><br><a href="#store">Store Locator</a></p>
+            </article>
+            <article class="sitemap-card">
+              <h3>Help</h3>
+              <p><a href="#support">Support</a><br><a href="#contact">Contact Us</a></p>
+            </article>
+          </div>
+        </section>
+
+        <footer id="contact">
+        <div class="footer-content">
+        <div>
+        <h3>♛ ALBERTO</h3>
+        <p>The Art of Time.</p>
+        <p>Timeless luxury watches.</p>
+        </div>
+        <div>
+        <h3>QUICK LINKS</h3>
+        <p><a href="#home">Home</a></p>
+        <p><a href="#collections">Collections</a></p>
+        <p><a href="#watches">Watches</a></p>
+        <p><a href="#gallery">Gallery</a></p>
+        <p><a href="#technology">Technology</a></p>
+        <p><a href="#sitemap">Sitemap</a></p>
+        </div>
+        <div>
+        <h3>CONTACT US</h3>
+        <p>Karachi, Pakistan</p>
+        <p>info@alberto.example</p>
+        <p>+92 300 0000000</p>
+        </div>
+        </div>
+        
+        <div class="copyright">
+        © 2026 ALBERTO WATCHES | ALL RIGHTS RESERVED
+        </div>
+        </footer>
+        
+        <!-- SHOPPING CART -->
+        <div class="cart-modal" id="cartModal" onclick="if(event.target===this)closeCart()">
+          <div class="cart-panel">
+            <div class="cart-head"><h2>YOUR <span class="gold">CART</span></h2><button class="cart-close" onclick="closeCart()">×</button></div>
+            <div id="cartItems"></div><div id="cartSummary"></div>
+          </div>
+        </div>
+        
+        <!-- PRODUCT POPUP -->
+        
+        <div class="modal" id="modal">
+        <div class="modal-content">
+        <button class="close" onclick="closeModal()">×</button>
+        <img id="modalImg" src="" alt="Selected watch">
+        <div class="modal-info">
+        <h2 id="modalName"></h2>
+        <h3 class="gold" id="modalPrice"></h3>
+        <br>
+        <p id="modalDescription"></p>
+        <p>Premium design and elegant finishing.</p>
+        <button class="btn" onclick="addToCart(activeProductId);closeModal();openCart()">ADD TO CART</button>
+        </div>
+        </div>
+        </div>
+<script>
+
+// 20 WATCH PRODUCTS
+
+const watches=[
+["Aurelius Gold","Classic","AB-101",24500,"assets/classic-1.jpg"],
+["Noir Regent","Executive","AB-102",32000,"assets/img/images (6).jpg"],
+["Chrono Elite","Chronograph","AB-103",38500,"assets/img/images (7).jpg"],
+["Midnight Steel","Sport","AB-104",28900,"assets/sport-1.jpg"],
+["Heritage Rose","Heritage","AB-105",29500,"assets/img/images (9).jpg"],
+["Pureline Silver","Minimal","AB-106",19900,"assets/img/images (10).jpg"],
+["Imperial Black","Executive","AB-107",35000,"assets/img/images (8).jpg"],
+["Velocity Pro","Sport","AB-108",31500,"assets/sport-2.jpg"],
+["Classic Moon","Classic","AB-109",22500,"assets/classic-2.jpg"],
+["Grand Chrono","Chronograph","AB-110",42000,"assets/executive.jpg"],
+["Legacy Brown","Heritage","AB-111",27500,"assets/heritage-2.jpg"],
+["Sculpt Silver","Minimal","AB-112",21000,"assets/classic-2.jpg"],
+["Regal Gold","Executive","AB-113",39500,"assets/executive.jpg"],
+["Aero Sport","Sport","AB-114",26900,"assets/sport-3.jpg"],
+["Heritage 88","Heritage","AB-115",33000,"assets/heritage-1.jpg"],
+["Essence White","Minimal","AB-116",18500,"assets/heritage-2.jpg"],
+["Classic Reserve","Classic","AB-117",25900,"assets/classic-wide.jpg"],
+["Titan Chrono","Chronograph","AB-118",44500,"assets/img/images (11).jpg"],
+["Urban Edge","Sport","AB-119",30500,"assets/sport-4.jpg"],
+["Sovereign Gold","Executive","AB-120",49000,"assets/classic-wide.jpg"]];
+
+let currentFilter="All";
+
+let activeProductId=null;
+let cart=JSON.parse(localStorage.getItem("albertoCart")||"{}");
+
+function saveCart(){
+    localStorage.setItem("albertoCart",JSON.stringify(cart));
+    updateCartCount();
+}
+
+function updateCartCount(){
+    const cartCountEl = document.getElementById("cartCount");
+    if(cartCountEl){
+        cartCountEl.textContent=Object.values(cart).reduce((sum,qty)=>sum+qty,0);
+    }
+}
+
+function addToCart(id){
+    if(!id)return;
+    cart[id]=(cart[id]||0)+1;
+    saveCart(); 
+    renderCart();
+    alert("Added to cart!");
+}
+
+function changeCartQty(id,change){
+    cart[id]=(cart[id]||0)+change;
+    if(cart[id]<=0)delete cart[id];
+    saveCart(); 
+    renderCart();
+}
+
+function removeFromCart(id){
+    delete cart[id];
+    saveCart();
+    renderCart();
+}
+
+function renderCart(){
+    const items=document.getElementById("cartItems");
+    const summary=document.getElementById("cartSummary");
+    if(!items || !summary) return;
+
+    const entries=Object.entries(cart);
+    if(!entries.length){
+        items.innerHTML='<div class="cart-empty">Your cart is empty.<br>Discover a timepiece from our collection.</div>';
+        summary.innerHTML=''; 
+        return;
+    }
+    let total=0;
+    items.innerHTML=entries.map(([id,qty])=>{
+        const w=watches.find(item=>item[2]===id);
+        if(!w)return '';
+        total+=w[3]*qty;
+        return `<div class="cart-item">
+          <img src="${w[4]}" alt="${w[0]}">
+          <div><h3>${w[0]}</h3><p>PKR ${w[3].toLocaleString("en-PK")}</p>
+            <div class="cart-controls">
+              <button onclick="changeCartQty('${id}',-1)">−</button><span>${qty}</span>
+              <button onclick="changeCartQty('${id}',1)">+</button>
+            </div>
+          </div>
+          <button class="remove-item" onclick="removeFromCart('${id}')" aria-label="Remove ${w[0]}">×</button>
+        </div>`;
+    }).join('');
+    const orderLines=entries.map(([id,qty])=>{const w=watches.find(item=>item[2]===id);return w?w[0]+' x '+qty:''}).join('\n');
+    summary.innerHTML=`<div class="cart-total"><span>Total</span><strong>PKR ${total.toLocaleString("en-PK")}</strong></div>
+      <a class="btn cart-checkout" href="mailto:info@alberto.example?subject=ALBERTO%20Order%20Enquiry&body=${encodeURIComponent(orderLines)}">PROCEED TO ORDER</a>`;
+}
+
+function openCart(){
+    renderCart();
+    const cartModal = document.getElementById("cartModal");
+    if(cartModal) cartModal.style.display="flex";
+}
+
+function closeCart(){
+    const cartModal = document.getElementById("cartModal");
+    if(cartModal) cartModal.style.display="none";
+}
+
+function renderProducts(list){
+    const grid=document.getElementById("productGrid");
+    if(!grid) return;
+    grid.innerHTML="";
+
+    list.forEach(w=>{
+        grid.innerHTML+=`
+        <div class="product">
+        <img src="${w[4]}" alt="${w[0]}" loading="lazy">
+
+        <div class="product-info">
+        <small class="gold">${w[2]}</small>
+        <h3>${w[0]}</h3>
+
+        <div class="price">
+        PKR ${w[3].toLocaleString("en-PK")}
+        </div>
+
+        <button onclick="showDetails('${w[2]}')">
+        VIEW DETAILS
+        </button>
+        <button class="add-cart-btn" onclick="addToCart('${w[2]}')">ADD TO CART</button>
+        </div>
+        </div>
+        `;
+    });
+}
+
+function filterProducts(category,button){
+    currentFilter=category;
+    document.querySelectorAll(".filters button").forEach(b=>{
+        b.classList.remove("active");
+    });
+    if(button) button.classList.add("active");
+    searchProducts();
+}
+
+function searchProducts(){
+    const searchInput = document.getElementById("search");
+    const search = searchInput ? searchInput.value.toLowerCase() : "";
+
+    const filtered=watches.filter(w=>{
+        const categoryMatch=currentFilter==="All"||w[1]===currentFilter;
+        const searchMatch=w.join(" ").toLowerCase().includes(search);
+        return categoryMatch&&searchMatch;
+    });
+    renderProducts(filtered);
+}
+
+// PRICE LIST
+const rows=document.getElementById("priceRows");
+if(rows){
+    watches.forEach(w=>{
+        rows.innerHTML+=`
+        <tr>
+        <td>${w[0]}</td>
+        <td>${w[2]}</td>
+        <td class="gold">PKR ${w[3].toLocaleString("en-PK")}</td>
+        </tr>
+        `;
+    });
+}
+
+// PRODUCT POPUP
+function showDetails(id){
+    const w=watches.find(item=>item[2]===id);
+    if(!w) return;
+
+    activeProductId = id; // Yahan activeProductId set ho raha hai
+
+    document.getElementById("modalImg").src=w[4];
+    document.getElementById("modalName").innerText=w[0];
+    document.getElementById("modalPrice").innerText=
+    "PKR "+w[3].toLocaleString("en-PK");
+
+    document.getElementById("modalDescription").innerText=
+    "ALBERTO "+w[0]+" is a refined "+w[1]+
+    " collection timepiece designed for elegance and everyday style.";
+
+    document.getElementById("modal").style.display="flex";
+}
+
+function closeModal(){
+    document.getElementById("modal").style.display="none";
+}
+
+const modalEl = document.getElementById("modal");
+if(modalEl){
+    modalEl.addEventListener("click",e=>{
+        if(e.target.id==="modal") closeModal();
+    });
+}
+
+document.addEventListener("keydown",e=>{
+    if(e.key==="Escape") {
+        closeModal();
+        closeCart();
+    }
+});
+
+// DARK LIGHT MODE
+function toggleTheme(){
+    document.body.classList.toggle("light");
+}
+
+// MOBILE MENU
+function toggleMenu(){
+    const navLinks = document.getElementById("navLinks");
+    if(navLinks){
+        navLinks.classList.toggle("show");
+    }
+}
+
+// Close mobile menu when clicking any menu link
+document.querySelectorAll("nav ul a").forEach(link => {
+    link.addEventListener("click", () => {
+        const navLinks = document.getElementById("navLinks");
+        if(navLinks){
+            navLinks.classList.remove("show");
+        }
+    });
+});
+
+// NEWSLETTER
+function subscribe(){
+    const email=document.getElementById("email");
+    if(!email || !email.value){
+        alert("Please enter your email.");
+        return;
+    }
+    alert("Thank you for subscribing to ALBERTO!");
+    email.value="";
+}
+
+// INITIAL DISPLAY
+renderProducts(watches);
+updateCartCount();
+renderCart();
+</script>
+
+<div id="albertoTicker" role="status" aria-live="off"><span class="ticker-track" id="tickerText">ALBERTO WATCHES | Date and time | Location</span></div>
+
+<script id="alberto-required-features">
+(function(){
+  // A local counter is used because this static website has no server/database.
+  var countElement = document.getElementById('visitorCount');
+  try {
+    var count = Number(localStorage.getItem('albertoVisitCount') || 0) + 1;
+    localStorage.setItem('albertoVisitCount', String(count));
+    if(countElement) countElement.textContent = count.toLocaleString();
+  } catch(error) {
+    if(countElement) countElement.textContent = '1';
+  }
+
+  var ticker = document.getElementById('tickerText');
+  var locationLabel = 'Location: Allow location access';
+  function updateTicker(){
+    if(!ticker) return;
+    var now = new Date();
+    var date = now.toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+    var time = now.toLocaleTimeString();
+    ticker.textContent = 'ALBERTO WATCHES  |  Date: ' + date + '  |  Time: ' + time + '  |  ' + locationLabel + '  |  THE ART OF TIME';
+  }
+  updateTicker();
+  window.setInterval(updateTicker,1000);
+
+  if(navigator.geolocation){
+    navigator.geolocation.getCurrentPosition(function(position){
+      locationLabel = 'Location: ' + position.coords.latitude.toFixed(3) + '°, ' + position.coords.longitude.toFixed(3) + '°';
+      updateTicker();
+    },function(){
+      locationLabel = 'Location: Permission not granted';
+      updateTicker();
+    },{enableHighAccuracy:false,timeout:10000,maximumAge:300000});
+  } else {
+    locationLabel = 'Location: Not available in this browser';
+    updateTicker();
+  }
+
+  var links = document.querySelectorAll('#navLinks a');
+  links.forEach(function(link){
+    link.addEventListener('click',function(){
+      links.forEach(function(item){item.classList.remove('active');});
+      link.classList.add('active');
+      var menu = document.getElementById('navLinks');
+      if(menu) menu.classList.remove('show');
+    });
+  });
+})();
+</script>
+</body>
+</html>

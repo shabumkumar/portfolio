@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#11151a"/><rect x="24" y="24" width="752" height="452" rx="16" fill="#1b2229" stroke="#d5b36b" stroke-width="2"/>
+<text x="65" y="100" fill="#fff" font-size="32" font-family="Arial" font-weight="bold">CAR <tspan fill="#d5b36b">RENTAL.</tspan></text><text x="65" y="145" fill="#d5b36b" font-size="16" font-family="Arial" letter-spacing="4">PREMIUM CAR RENTAL SERVICE</text>
+<text x="65" y="220" fill="#fff" font-size="38" font-family="Arial" font-weight="bold">Drive Your Dream.</text><text x="65" y="265" fill="#fff" font-size="32" font-family="Arial">Explore Your World.</text>
+<g transform="translate(160 300)"><path d="M70 80 L100 25 Q115 5 145 5 L300 5 Q330 8 355 45 L390 75 L420 85 L420 125 L30 125 L30 90Z" fill="#d5b36b"/><path d="M120 30 L150 15 L230 15 L230 65 L100 65Z" fill="#23313b"/><path d="M250 15 L295 18 L335 60 L250 60Z" fill="#23313b"/><circle cx="110" cy="125" r="34" fill="#111" stroke="#aaa" stroke-width="8"/><circle cx="335" cy="125" r="34" fill="#111" stroke="#aaa" stroke-width="8"/></g>
+<text x="65" y="445" fill="#aaa" font-size="18" font-family="Arial">Browse • Choose • Book your ride</text></svg>

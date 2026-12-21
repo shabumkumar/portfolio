@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Placeholder preview for a future project">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1416"/>
+      <stop offset="1" stop-color="#080b0d"/>
+    </linearGradient>
+    <linearGradient id="p1glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff88" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00ff88" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="p1grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#p1bg)"/>
+  <rect width="800" height="500" fill="url(#p1grid)"/>
+  <rect width="800" height="46" fill="#111619"/>
+  <circle cx="26" cy="23" r="5" fill="#ff5f57"/><circle cx="46" cy="23" r="5" fill="#febc2e"/><circle cx="66" cy="23" r="5" fill="#28c840"/>
+  <rect x="110" y="13" width="250" height="20" rx="6" fill="#0a0d0f" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="124" y="27" font-family="monospace" font-size="10" fill="#7c8898">preview://project-01</text>
+
+  <rect x="0" y="46" width="150" height="454" fill="#0b1012"/>
+  <path d="M0 46h150v454H0z" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+  <rect x="20" y="78" width="74" height="10" rx="3" fill="#00ff88" opacity="0.8"/>
+  <rect x="20" y="120" width="102" height="9" rx="3" fill="#ffffff" opacity="0.13"/>
+  <rect x="20" y="150" width="86" height="9" rx="3" fill="#ffffff" opacity="0.13"/>
+  <rect x="20" y="180" width="110" height="9" rx="3" fill="#ffffff" opacity="0.13"/>
+  <rect x="20" y="210" width="76" height="9" rx="3" fill="#ffffff" opacity="0.13"/>
+
+  <rect x="182" y="78" width="380" height="22" rx="4" fill="#ffffff" opacity="0.2"/>
+  <rect x="182" y="112" width="300" height="12" rx="4" fill="#ffffff" opacity="0.1"/>
+  <rect x="182" y="152" width="110" height="34" rx="7" fill="#00ff88" opacity="0.85"/>
+  <rect x="304" y="152" width="90" height="34" rx="7" fill="none" stroke="#00d9ff" stroke-opacity="0.5"/>
+
+  <rect x="182" y="222" width="180" height="130" rx="8" fill="#121a1d" stroke="#00ff88" stroke-opacity="0.2"/>
+  <rect x="382" y="222" width="180" height="130" rx="8" fill="#121a1d" stroke="#00d9ff" stroke-opacity="0.18"/>
+  <rect x="582" y="78" width="180" height="274" rx="8" fill="url(#p1glow)" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="672" cy="198" r="46" fill="none" stroke="#00ff88" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="672" cy="198" r="26" fill="none" stroke="#00d9ff" stroke-opacity="0.4" stroke-width="2"/>
+
+  <rect x="182" y="380" width="580" height="12" rx="4" fill="#ffffff" opacity="0.08"/>
+  <rect x="182" y="408" width="420" height="12" rx="4" fill="#ffffff" opacity="0.06"/>
+  <rect x="182" y="436" width="510" height="12" rx="4" fill="#ffffff" opacity="0.06"/>
+
+  <rect x="238" y="196" width="324" height="204" rx="14" fill="#080b0d" fill-opacity="0.88" stroke="#00ff88" stroke-opacity="0.35"/>
+  <text x="400" y="274" text-anchor="middle" font-family="monospace" font-size="22" fill="#00ff88">PROJECT PREVIEW</text>
+  <text x="400" y="306" text-anchor="middle" font-family="monospace" font-size="12" fill="#9aa6b5">Replace with a real screenshot</text>
+  <text x="400" y="334" text-anchor="middle" font-family="monospace" font-size="11" fill="#5f6a7a">when the project is published</text>
+</svg>

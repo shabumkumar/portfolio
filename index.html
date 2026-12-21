@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shabam Kumar — Web Developer | Building the Web, One Line at a Time</title>
+  <meta name="description" content="Shabam Kumar is a web developer, college student and Aptech learner building responsive websites and working toward becoming a professional Full-Stack Developer. Explore skills, projects and ways to connect.">
+  <meta name="keywords" content="Shabam Kumar, web developer, frontend developer, full-stack developer, responsive web design, HTML, CSS, JavaScript, Bootstrap, JSON, Git, Aptech, portfolio">
+  <meta name="author" content="Shabam Kumar">
+  <meta name="theme-color" content="#0A0A0B">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shabam Kumar — Web Developer">
+  <meta property="og:description" content="Building the Web, One Line at a Time. A developer portfolio by Shabam Kumar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shabam Kumar — Web Developer">
+  <meta name="twitter:description" content="Building the Web, One Line at a Time. A developer portfolio by Shabam Kumar.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0B'/%3E%3Cpath d='M14 20l12 12-12 12' fill='none' stroke='%2300FF88' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M32 46h18' stroke='%2300D9FF' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Shabam Kumar",
+      "jobTitle": "Web Developer",
+      "description": "Web developer and student learning web development at Aptech, working toward becoming a professional Full-Stack Developer.",
+      "email": "mailto:shabumverwani4@gmail.com",
+      "telephone": "+923331219279",
+      "knowsAbout": ["HTML", "CSS", "JavaScript", "Bootstrap", "JSON", "Git", "Responsive Web Design", "Frontend Development"]
+    }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Shabam.dev — home">
+        <span class="logo-mark" aria-hidden="true">&gt;_</span>
+        <span>Shabam<span class="logo-dot">.dev</span></span>
+      </a>
+
+      <button class="hamburger" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#journey">Journey</a></li>
+          <li><a class="nav-link nav-link--cta" href="./assets/Shabam_Kumar_CV.pdf" download="Shabam_Kumar_CV.pdf" data-cv-action="open-and-download">Download CV <span aria-hidden="true">↓</span></a></li>
+          <li><a class="nav-link nav-link--cta" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="eyebrow-dot"></span> // welcome to my terminal</p>
+
+          <div class="terminal window reveal" data-delay="1" role="group" aria-label="Terminal introduction. whoami: Shabam Kumar. role: Web Developer. goal: Future Full-Stack Developer.">
+            <div class="window-bar" aria-hidden="true">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <span class="window-title">shabam@dev: ~</span>
+              <span class="window-tag">bash</span>
+            </div>
+            <div class="terminal-body" aria-hidden="true">
+              <div class="term-row"><span class="term-prompt">$</span> <span class="term-cmd" data-typing="whoami">whoami</span></div>
+              <p class="term-response" data-response="Shabam Kumar">Shabam Kumar</p>
+              <div class="term-row"><span class="term-prompt">$</span> <span class="term-cmd" data-typing="role">role</span></div>
+              <p class="term-response" data-response="Web Developer">Web Developer</p>
+              <div class="term-row"><span class="term-prompt">$</span> <span class="term-cmd" data-typing="goal">goal</span></div>
+              <p class="term-response" data-response="Future Full-Stack Developer">Future Full-Stack Developer</p>
+            </div>
+            <div class="terminal-foot" aria-hidden="true"><span class="status-dot"></span> session active <span class="terminal-foot-sep">/</span> 3 commands loaded</div>
+          </div>
+
+          <h1 class="hero-title reveal" id="hero-title" data-delay="2">Building the Web,<br><span class="gradient-text">One Line at a Time.</span></h1>
+          <p class="hero-description reveal" data-delay="3">I'm a creative web developer passionate about building responsive websites, exploring new technologies, and turning ideas into interactive digital experiences.</p>
+
+          <div class="hero-actions reveal" data-delay="4">
+            <a class="btn btn-primary" href="#projects">Explore My Projects <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="./assets/Shabam_Kumar_CV.pdf" download="Shabam_Kumar_CV.pdf" data-cv-action="open-and-download">Download CV <span aria-hidden="true">↓</span></a>
+          </div>
+
+          <ul class="hero-meta reveal" data-delay="5" aria-label="At a glance">
+            <li><strong>06</strong><span>Core skills</span></li>
+            <li><strong>100%</strong><span>Responsive</span></li>
+            <li><strong>∞</strong><span>Curiosity</span></li>
+          </ul>
+        </div>
+
+        <!-- Main profile photograph: assets/profile.jpg -->
+        <div class="hero-visual reveal" data-delay="3">
+          <div class="photo-stage">
+            <div class="photo-glow" aria-hidden="true"></div>
+            <div class="photo-frame">
+              <img src="assets/profile.jpg" alt="Photograph of Shabam Kumar, web developer" width="900" height="1125" fetchpriority="high" decoding="async">
+              <span class="photo-vignette" aria-hidden="true"></span>
+              <span class="photo-corner photo-corner--tl" aria-hidden="true"></span>
+              <span class="photo-corner photo-corner--tr" aria-hidden="true"></span>
+              <span class="photo-corner photo-corner--bl" aria-hidden="true"></span>
+              <span class="photo-corner photo-corner--br" aria-hidden="true"></span>
+              <div class="photo-meta" aria-hidden="true"><span class="photo-meta-dot"></span> shabam.jpg <span class="photo-meta-sep">//</span> portrait</div>
+            </div>
+            <div class="photo-badge photo-badge--dev" aria-hidden="true"><span class="badge-code">&lt;/&gt;</span> Web Developer</div>
+            <div class="photo-badge photo-badge--future" aria-hidden="true"><span class="badge-spark">✦</span> Building the Future</div>
+          </div>
+          <p class="photo-status" aria-hidden="true"><span class="status-dot"></span> profile loaded // ready to build</p>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section"><span></span> scroll to explore</a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-photo-frame">
+            <img src="assets/profile.jpg" alt="Closer crop of Shabam Kumar" width="900" height="1125" loading="lazy" decoding="async">
+            <span class="about-photo-vignette" aria-hidden="true"></span>
+            <span class="about-photo-corner about-photo-corner--tl" aria-hidden="true"></span>
+            <span class="about-photo-corner about-photo-corner--br" aria-hidden="true"></span>
+          </div>
+          <p class="about-photo-label" aria-hidden="true"><span class="status-dot status-dot--cyan"></span> same person, closer look</p>
+        </div>
+
+        <div class="about-copy">
+          <div class="section-head reveal">
+            <p class="kicker">// About Me</p>
+            <h2 class="section-title" id="about-title">A developer, still <span class="gradient-text">leveling up.</span></h2>
+          </div>
+
+          <p class="body-copy reveal" data-delay="1">Hi, I'm Shabam Kumar, a web developer and student currently pursuing my education in college and learning web development at Aptech. I enjoy coding, designing modern interfaces, building responsive websites, and solving problems. I'm always curious about new technologies and continuously working to improve my skills. My goal is to become a professional Full-Stack Developer and create meaningful digital experiences.</p>
+
+          <div class="info-terminal reveal" data-delay="2" aria-label="Quick facts about Shabam Kumar">
+            <div class="info-terminal-bar" aria-hidden="true"><span class="window-dots"><span></span><span></span><span></span></span> about.json</div>
+            <dl class="info-list">
+              <div class="info-row"><dt>name</dt><dd>"Shabam Kumar"</dd></div>
+              <div class="info-row"><dt>role</dt><dd>"Web Developer"</dd></div>
+              <div class="info-row"><dt>education</dt><dd>"College Student"</dd></div>
+              <div class="info-row"><dt>learning</dt><dd>"Web Development @ Aptech"</dd></div>
+              <div class="info-row"><dt>interests</dt><dd>"Coding · Designing · Problem-Solving"</dd></div>
+              <div class="info-row"><dt>goal</dt><dd>"Professional Full-Stack Developer"</dd></div>
+            </dl>
+          </div>
+
+          <ul class="trait-list reveal" data-delay="3" aria-label="Personality traits">
+            <li>Professional</li><li>Creative</li><li>Friendly</li><li>Curious</li><li>Innovative</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="kicker">// Technical Skills</p>
+          <h2 class="section-title" id="skills-title">The tools behind <span class="gradient-text">the build.</span></h2>
+          <p class="section-lead">A focused toolkit for turning ideas into clean, responsive interfaces.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card spotlight reveal" data-delay="1">
+            <span class="card-index" aria-hidden="true">01</span>
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M12 6h24l-2 30-10 6-10-6L12 6Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 13v22m-7-16h7m-7 8h7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">Structure &amp; semantic markup</p>
+            <span class="skill-line" aria-hidden="true"></span>
+          </article>
+
+          <article class="card skill-card spotlight reveal" data-delay="2">
+            <span class="card-index" aria-hidden="true">02</span>
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M12 6h24l-2 30-10 6-10-6L12 6Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 17c3-3 9-3 12 0m-13 6c4-4 13-4 17 0m-15 6c3-3 9-3 12 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc">Styling &amp; responsive layouts</p>
+            <span class="skill-line" aria-hidden="true"></span>
+          </article>
+
+          <article class="card skill-card spotlight reveal" data-delay="3">
+            <span class="card-index" aria-hidden="true">03</span>
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="7" y="8" width="34" height="32" rx="5" stroke="currentColor" stroke-width="2.4"/><path d="M19 19l-5 5 5 5m10-10 5 5-5 5m-3-13-3 17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Logic &amp; interactivity</p>
+            <span class="skill-line" aria-hidden="true"></span>
+          </article>
+
+          <article class="card skill-card spotlight reveal" data-delay="1">
+            <span class="card-index" aria-hidden="true">04</span>
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="7" y="8" width="34" height="32" rx="7" stroke="currentColor" stroke-width="2.4"/><path d="M16 19h16m-14 5h12m-14 5h16m-10-17v20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+            <h3 class="skill-name">Bootstrap</h3>
+            <p class="skill-desc">Fast, responsive UI systems</p>
+            <span class="skill-line" aria-hidden="true"></span>
+          </article>
+
+          <article class="card skill-card spotlight reveal" data-delay="2">
+            <span class="card-index" aria-hidden="true">05</span>
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M18 9c-5 0-5 4-5 6s0 6-5 6c5 0 5 4 5 6s0 6 5 6m12-24c5 0 5 4 5 6s0 6 5 6c-5 0-5 4-5 6s0 6-5 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 class="skill-name">JSON</h3>
+            <p class="skill-desc">Clean data exchange</p>
+            <span class="skill-line" aria-hidden="true"></span>
+          </article>
+
+          <article class="card skill-card spotlight reveal" data-delay="3">
+            <span class="card-index" aria-hidden="true">06</span>
+            <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="14" cy="12" r="4" stroke="currentColor" stroke-width="2.4"/><circle cx="14" cy="36" r="4" stroke="currentColor" stroke-width="2.4"/><circle cx="34" cy="18" r="4" stroke="currentColor" stroke-width="2.4"/><path d="M14 16v16m0-8c0 5 5 6 10 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+            <h3 class="skill-name">Git</h3>
+            <p class="skill-desc">Version control &amp; tracking</p>
+            <span class="skill-line" aria-hidden="true"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section section--projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">// Featured Projects</p>
+          <h2 class="section-title" id="projects-title">Selected <span class="gradient-text">projects.</span></h2>
+          <p class="section-lead">A selection of website projects I have built, focused on responsive layouts, visual design, and interactive details.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card spotlight reveal" data-delay="1">
+            <div class="project-media">
+              <img src="assets/project-watch.svg" alt="Preview of ALBERTO luxury watches website" width="800" height="500" loading="lazy" decoding="async">
+              <span class="project-badge">WEB DESIGN</span>
+              <span class="project-number" aria-hidden="true">01 / 02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">ALBERTO — Luxury Watches</h3>
+              <p class="project-desc">A luxury watch storefront concept featuring an elegant dark theme, gold accents, watch collections, and responsive browsing.</p>
+              <ul class="tech-tags" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-small btn-primary" href="projects/alberto-watches/index.html" target="_blank" rel="noopener">Live Demo <span aria-hidden="true">↗</span></a>
+                <button class="btn btn-small btn-outline" type="button" data-soon="GitHub repository">GitHub <span aria-hidden="true">↗</span></button>
+              </div>
+              <p class="project-note">Local demo included in this portfolio package.</p>
+            </div>
+          </article>
+
+          <article class="card project-card spotlight reveal" data-delay="2">
+            <div class="project-media">
+              <img src="assets/project-car-rental.svg" alt="Preview of premium car rental website" width="800" height="500" loading="lazy" decoding="async">
+              <span class="project-badge">WEB DESIGN</span>
+              <span class="project-number" aria-hidden="true">02 / 02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Premium Car Rental</h3>
+              <p class="project-desc">A car rental website concept with vehicle categories, booking flow, FAQs, contact details, and responsive navigation.</p>
+              <ul class="tech-tags" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-small btn-primary" href="projects/car-rental/index.html" target="_blank" rel="noopener">Live Demo <span aria-hidden="true">↗</span></a>
+                <button class="btn btn-small btn-outline" type="button" data-soon="GitHub repository">GitHub <span aria-hidden="true">↗</span></button>
+              </div>
+              <p class="project-note">Local demo included in this portfolio package.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT I DO ================= -->
+    <section class="section section--services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="kicker">// What I Do</p>
+          <h2 class="section-title" id="services-title">From idea to <span class="gradient-text">interface.</span></h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card spotlight reveal" data-delay="1">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="3" y="5" width="26" height="19" rx="3" stroke="currentColor" stroke-width="2"/><path d="M11 28h10m-5-4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 13h6m-6 4h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Responsive Web Design</h3>
+            <p>Layouts that look and feel right on every screen size.</p>
+            <span class="service-index" aria-hidden="true">01</span>
+          </article>
+          <article class="card service-card spotlight reveal" data-delay="2">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m12 10-6 6 6 6m8-12 6 6-6 6m-2-16-4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Frontend Development</h3>
+            <p>Turning designs into clean, interactive browser experiences.</p>
+            <span class="service-index" aria-hidden="true">02</span>
+          </article>
+          <article class="card service-card spotlight reveal" data-delay="3">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="20" rx="3" stroke="currentColor" stroke-width="2"/><path d="M4 12h24M9 9h.01M13 9h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m12 19 3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Website Development</h3>
+            <p>Building complete, well-structured sites from the ground up.</p>
+            <span class="service-index" aria-hidden="true">03</span>
+          </article>
+          <article class="card service-card spotlight reveal" data-delay="1">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m16 4 3.2 7.2L27 13l-5.2 4.6L23 26l-7-4-7 4 1.2-8.4L5 13l7.8-1.8L16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <h3>Modern UI Design</h3>
+            <p>Crafting focused interfaces with thoughtful details and type.</p>
+            <span class="service-index" aria-hidden="true">04</span>
+          </article>
+          <article class="card service-card spotlight reveal" data-delay="2">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 6h20v14H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13 26h6m-3-6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m13 11 3 3-3 3m5 0h2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Interactive Web Experiences</h3>
+            <p>Adding motion and feedback that make a site feel alive.</p>
+            <span class="service-index" aria-hidden="true">05</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="section section--journey" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="kicker">// My Journey</p>
+          <h2 class="section-title" id="journey-title">The road <span class="gradient-text">so far.</span></h2>
+          <p class="section-lead">Every step is a commit in an ongoing build.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="card timeline-card spotlight">
+              <span class="timeline-step">STEP 01</span>
+              <h3>Started learning web development</h3>
+              <p>First steps into the browser: understanding how the web works and writing the first lines of HTML and CSS.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="card timeline-card spotlight">
+              <span class="timeline-step">STEP 02</span>
+              <h3>College education</h3>
+              <p>Building a strong academic foundation while continuing to explore technology and problem-solving.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="card timeline-card spotlight">
+              <span class="timeline-step">STEP 03</span>
+              <h3>Learning web development at Aptech</h3>
+              <p>Structured, hands-on learning that sharpened fundamentals and encouraged consistent practice.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="card timeline-card spotlight">
+              <span class="timeline-step">STEP 04</span>
+              <h3>Practicing the toolkit</h3>
+              <p>Working regularly with HTML, CSS, JavaScript, Bootstrap, JSON and Git to turn knowledge into habit.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="card timeline-card spotlight">
+              <span class="timeline-step">STEP 05</span>
+              <h3>Building responsive websites</h3>
+              <p>Designing and coding layouts that adapt gracefully from small phones to large desktop screens.</p>
+            </article>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="card timeline-card spotlight timeline-card--goal">
+              <span class="timeline-step">STEP 06</span>
+              <h3>Toward Professional Full-Stack Developer</h3>
+              <p>The current goal: keep learning, keep building, and grow into a professional full-stack developer.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ================= RESUME / CV ================= -->
+    <section class="section section--resume" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">// Curriculum Vitae</p>
+          <h2 class="section-title" id="resume-title">My professional <span class="gradient-text">profile.</span></h2>
+          <p class="section-lead">A quick overview of my skills, learning journey, and selected website projects.</p>
+        </div>
+
+        <div class="resume-panel card spotlight reveal">
+          <div class="resume-topline">
+            <span class="resume-file-mark" aria-hidden="true">CV</span>
+            <div>
+              <p class="resume-kicker">AVAILABLE FOR OPPORTUNITIES</p>
+              <h3>Shabam Kumar</h3>
+              <p class="resume-role">Web Developer · Aspiring Full-Stack Developer</p>
+            </div>
+          </div>
+
+          <div class="resume-summary">
+            <p>Motivated web development learner currently pursuing college education and studying web development at Aptech. Interested in responsive websites, modern user interfaces, and interactive digital experiences.</p>
+          </div>
+
+          <div class="resume-details">
+            <div class="resume-detail">
+              <span class="resume-detail-label">TECHNICAL SKILLS</span>
+              <p>HTML5 · CSS3 · JavaScript · Bootstrap · JSON · Git</p>
+            </div>
+            <div class="resume-detail">
+              <span class="resume-detail-label">SELECTED PROJECTS</span>
+              <p>ALBERTO Luxury Watches · Premium Car Rental Website</p>
+            </div>
+            <div class="resume-detail">
+              <span class="resume-detail-label">EDUCATION &amp; LEARNING</span>
+              <p>College Student · Web Development learning at Aptech</p>
+            </div>
+            <div class="resume-detail">
+              <span class="resume-detail-label">CONTACT</span>
+              <p><a href="mailto:shabumverwani4@gmail.com">shabumverwani4@gmail.com</a> · <a href="tel:+923331219279">+92 333 1219279</a></p>
+            </div>
+          </div>
+
+          <div class="resume-actions">
+            <a class="btn btn-primary" href="assets/Shabam_Kumar_CV.pdf" target="_blank" rel="noopener">View CV <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="./assets/Shabam_Kumar_CV.pdf" download="Shabam_Kumar_CV.pdf" data-cv-action="open-and-download" type="application/pdf">Download CV <span aria-hidden="true">↓</span></a>
+            <button class="btn btn-outline" type="button" onclick="window.open('assets/Shabam_Kumar_CV.pdf', '_blank', 'noopener')?.print()">Print CV <span aria-hidden="true">⎙</span></button>
+          </div>
+          <p class="resume-note"><span class="status-dot"></span> PDF copy included with this portfolio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">$ contact --connect</p>
+          <h2 class="section-title" id="contact-title">Let's build <span class="gradient-text">something great.</span></h2>
+          <p class="section-lead">Have a project idea, question, or collaboration in mind? Feel free to reach out. Let's connect and create something great.</p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="card contact-card spotlight reveal" data-delay="1">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="3" y="7" width="26" height="18" rx="3" stroke="currentColor" stroke-width="2"/><path d="m4 9 12 9 12-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <p class="contact-label">EMAIL</p>
+            <a class="contact-value" href="mailto:shabumverwani4@gmail.com">shabumverwani4@gmail.com</a>
+            <div class="contact-actions">
+              <a class="btn btn-small btn-primary" href="mailto:shabumverwani4@gmail.com">Send Me an Email <span aria-hidden="true">↗</span></a>
+              <button class="btn btn-small btn-outline" type="button" id="copy-email" data-email="shabumverwani4@gmail.com">Copy Email</button>
+            </div>
+          </article>
+
+          <article class="card contact-card spotlight reveal" data-delay="2">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M9 4h5l2 6-3 2a15 15 0 0 0 7 7l2-3 6 2v5c0 2-2 3-4 3A21 21 0 0 1 6 8c0-2 1-4 3-4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <p class="contact-label">PHONE</p>
+            <a class="contact-value" href="tel:03331219279">03331219279</a>
+            <div class="contact-actions">
+              <a class="btn btn-small btn-primary" href="tel:03331219279">Call Me <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="card contact-card spotlight reveal" data-delay="3">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 26l2-5a11 11 0 1 1 6 5H6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 13c.7-1.6 2.2-2.5 4-2.5 2.9 0 5 2.3 5 5.5s-2.1 5.5-5 5.5c-1.1 0-2-.3-2.8-.9L11 22l.7-3.2c-.7-1-1-2.2-.7-3.3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <p class="contact-label">WHATSAPP</p>
+            <span class="contact-value">+92 333 1219279</span>
+            <div class="contact-actions">
+              <a class="btn btn-small btn-primary" href="https://wa.me/923331219279" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="contact-form-wrap card reveal" data-delay="2">
+          <div class="form-intro">
+            <p class="kicker">// Send a message</p>
+            <h3>Drop a note in the terminal.</h3>
+            <p>Fill in the details below. Fields are checked before you submit.</p>
+            <ul class="form-checklist" aria-hidden="true">
+              <li><span class="status-dot"></span> validation enabled</li>
+              <li><span class="status-dot status-dot--cyan"></span> response via email / WhatsApp</li>
+            </ul>
+          </div>
+
+          <form id="contact-form" novalidate aria-describedby="form-notice">
+            <div class="field-row">
+              <div class="field">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="fullName" placeholder="Your name" autocomplete="name" required aria-describedby="error-full-name">
+                <p class="field-error" id="error-full-name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email-address">Email Address</label>
+                <input type="email" id="email-address" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="error-email">
+                <p class="field-error" id="error-email" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required aria-describedby="error-subject">
+              <p class="field-error" id="error-subject" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea or question..." required aria-describedby="error-message"></textarea>
+              <p class="field-error" id="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary btn--submit" type="submit" id="submit-btn">Send Message <span aria-hidden="true">→</span></button>
+              <p class="form-hint">Prefer direct contact? Use email or WhatsApp above.</p>
+            </div>
+
+            <div class="form-notice" id="form-notice" role="status" aria-live="polite" hidden>
+              <span class="notice-icon" aria-hidden="true">!</span>
+              <div>
+                <strong>This form isn't connected to an email service yet.</strong>
+                <p>Nothing has been sent. Please reach out by <a href="mailto:shabumverwani4@gmail.com">email</a> or <a href="https://wa.me/923331219279" target="_blank" rel="noopener noreferrer">WhatsApp</a> instead — I'll get back to you. Your message stays in the form so you can copy it.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home"><span class="logo-mark" aria-hidden="true">&gt;_</span><span>Shabam<span class="logo-dot">.dev</span></span></a>
+        <p><strong>Shabam Kumar | Web Developer</strong></p>
+        <p class="footer-quote">"Designed &amp; built with curiosity and code."</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="mailto:shabumverwani4@gmail.com">shabumverwani4@gmail.com</a>
+        <a href="tel:03331219279">03331219279</a>
+        <a href="https://wa.me/923331219279" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+      </div>
+      <nav class="footer-col" aria-label="Footer navigation">
+        <h3>Navigation</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#resume">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-col footer-status">
+        <h3>Status</h3>
+        <p><span class="status-dot"></span> always learning</p>
+        <p><span class="status-dot status-dot--cyan"></span> building responsive sites</p>
+        <p class="footer-built">Built with HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Shabam Kumar. All rights reserved.</p>
+      <p class="footer-bottom-code">&lt;/&gt; end of file</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

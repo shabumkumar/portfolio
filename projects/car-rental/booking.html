@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Book Your Car</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<header>
+    <a href="index.html" class="logo">CAR<span>RENTAL.</span></a>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="cars.html">Our Cars</a>
+      <a href="economy.html">Economy</a>
+      <a href="luxury.html">Luxury</a>
+      <a href="suv.html">SUV</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a href="faqs.html">FAQs</a>
+    </nav>
+    <button class="menu" onclick="toggleMenu()">☰</button>
+  </header>
+<body>
+  
+    <div class="page-hero">
+        <h1>Book Your Car</h1>
+        <p>Complete the form to request your reservation</p>
+    </div>
+
+    <form class="booking-form" onsubmit="sendBooking(event)">
+        <input name="name" placeholder="Your Full Name" required>
+        <input name="phone" type="tel" placeholder="Phone Number" required>
+        <select name="car" required>
+            <option value="">Select Car Type</option>
+            <option>Economy</option>
+            <option>Luxury</option>
+            <option>SUV</option>
+        </select>
+        <label>Pickup Date</label><input name="pickup" type="date" required>
+        <label>Return Date</label><input name="return" type="date" required>
+        <button class="btn" type="submit">Send Booking Request</button>
+    </form>
+    <script src="assets/js/script.js"></script>
+    <footer>CAR<span>RENTAL.</span></footer>
+</body>
+
+</html>
